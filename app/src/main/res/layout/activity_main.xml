@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- 主内容区域 -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 底部菜单栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:background="@drawable/tab_background"
+        android:elevation="8dp">
+
+        <!-- 明细 -->
+        <LinearLayout
+            android:id="@+id/tab_detail"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/tab_detail_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_detail"
+                app:tint="@color/tab_unselected" />
+
+            <TextView
+                android:id="@+id/tab_detail_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="明细"
+                android:textSize="10sp"
+                android:textColor="@color/tab_unselected" />
+
+        </LinearLayout>
+
+        <!-- 图表 -->
+        <LinearLayout
+            android:id="@+id/tab_chart"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/tab_chart_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_chart"
+                app:tint="@color/tab_unselected" />
+
+            <TextView
+                android:id="@+id/tab_chart_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="图表"
+                android:textSize="10sp"
+                android:textColor="@color/tab_unselected" />
+
+        </LinearLayout>
+
+        <!-- 记账 -->
+        <LinearLayout
+            android:id="@+id/tab_account"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/tab_account_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_add_circle_outline"
+                app:tint="@color/tab_unselected" />
+
+            <TextView
+                android:id="@+id/tab_account_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="记账"
+                android:textSize="10sp"
+                android:textColor="@color/tab_unselected" />
+
+        </LinearLayout>
+
+        <!-- 便签 -->
+        <LinearLayout
+            android:id="@+id/tab_discover"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/tab_discover_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_note"
+                app:tint="@color/tab_unselected" />
+
+            <TextView
+                android:id="@+id/tab_discover_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="便签"
+                android:textSize="10sp"
+                android:textColor="@color/tab_unselected" />
+
+        </LinearLayout>
+
+        <!-- 我的 -->
+        <LinearLayout
+            android:id="@+id/tab_mine"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/tab_mine_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_mine"
+                app:tint="@color/tab_unselected" />
+
+            <TextView
+                android:id="@+id/tab_mine_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="我的"
+                android:textSize="10sp"
+                android:textColor="@color/tab_unselected" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

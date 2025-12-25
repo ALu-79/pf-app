@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    
+    <!-- 自定义颜色 -->
+    <color name="primary">#FFFF9A9E</color>
+    <color name="primary_dark">#FFFECFEF</color>
+    <color name="secondary">#FF9E9E9E</color>
+    <color name="background">#FFF5F5F5</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="error">#FFD32F2F</color>
+    <color name="success">#FF4CAF50</color>
+    <color name="theme_color">#FFFF9A9E</color>
+    
+    <!-- 渐变效果颜色 -->
+    <color name="tab_selected">#FFFF9A9E</color>
+    <color name="tab_unselected">#FF9E9E9E</color>
+    
+    <!-- 渐变颜色 -->
+    <color name="gradient_start">#FFFF9A9E</color>
+    <color name="gradient_end">#FFFECFEF</color>
+    
+    <!-- 其他颜色 -->
+    <color name="light_gray">#FFF5F5F5</color>
+    <color name="gray">#FF9E9E9E</color>
+    <color name="dark_gray">#FF555555</color>
+    <color name="blue">#FF2196F3</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- 收入和支出颜色 -->
+    <color name="income_color">#FF4CAF50</color>
+    <color name="income_green">#FF4CAF50</color>
+    <color name="expense_color">#FFF44336</color>
+</resources>
